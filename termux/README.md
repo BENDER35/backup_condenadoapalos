@@ -1,3 +1,5 @@
-# Termux — Backup de Equipos Windows en Red Local
-
-Lanzador Termux/Linux: `bash termux/backup-condenadoapalos.sh --install|--list|--run 1`. Detecta programas Python/Shell/Java del repo (ver PLATAFORMAS.md).
+# Versión Termux de backup_condenadoapalos
+```bash
+chmod +x backup_condenadoapalos.sh
+./termux/backup_condenadoapalos.sh.sh <comando> [args...]
+```
